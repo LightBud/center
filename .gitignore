@@ -1,0 +1,30 @@
+# macOS / Windows 系統檔
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+
+# Microsoft FrontPage / Expression Web 遺留與暫存檔
+_vti_cnf/
+_vti_pvt/
+_vti_script/
+_vti_txt/
+_vti_log/
+_private/
+_derived/
+1cnf/
+1pvt/
+*.btr
+*.lck
+
+# Adobe Dreamweaver 同步檔
+_notes/
+dwsync.xml
+
+# 編輯器 / 開發工具 / 暫存與手動備份檔
+.vscode/
+.idea/
+*.bak
+*bak*.htm
+*.tmp
+*~
